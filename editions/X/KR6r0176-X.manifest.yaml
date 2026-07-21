@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0176_000-X.yaml, hash: 'sha256:756f4345a8ca04644dc916dc41946edc3187d17e87bcbb71cae44582713190fb'}
+  - {seq: 0, filename: KR6r0176_000-X.yaml, hash: 'sha256:bdb8c7c4715424366485e2a1952e94d322c8b32ba6658ae4c974eeee3f2bf5bf'}
   - {seq: 1, filename: KR6r0176_001-X.yaml, hash: 'sha256:f618ca14eabe6e11819ba862f6b5aa4a6ee639f5bf813d927a38c6b1af647d76'}
   - {seq: 2, filename: KR6r0176_002-X.yaml, hash: 'sha256:c4a032e93cf99ebaa9d609a90c5e8d499a89862a91ae0e013b48b7bda5a55bc5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0176_000-X.markers.yaml, hash: 'sha256:61e3d7046fea67d6ea942ff7731532545718960398aba864b60bffcc0580abde'}
+  - {seq: 0, role: markers, filename: assets/KR6r0176_000-X.markers.yaml, hash: 'sha256:2b6bebab3b1551285f8dbe72e2166ce54812695a01c04322d14a471f1769f568'}
   - {seq: 1, role: markers, filename: assets/KR6r0176_001-X.markers.yaml, hash: 'sha256:ada8194a3e3c9041186d0e25d982e5b263e47684173966f7500fd3296c30ec36'}
   - {seq: 2, role: markers, filename: assets/KR6r0176_002-X.markers.yaml, hash: 'sha256:3b8a8c0d42779abe372cdbc17fff509eeec7d176887e23125baa4555c0a960e7'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0176_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 宋太平廣記報應部目錄
@@ -967,4 +967,4 @@ table_of_contents:
   label: 販海客
   type: mulu
   level: 1
-hash: sha256:5d4e10cfad0667a0959a0976463e0ef93b5a0be08544b7a235e7683be05716f4
+hash: sha256:52e2ba9bf240093bc0171bd793ac75ab629428bb98f17a15824136cd477b05eb
